@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Minhas Listas 📝</h1>
+
+<div class="botoes">
+    <button onclick="trocarLista('compras')">🛒 Compras</button>
+    <button onclick="trocarLista('viagem')">🎒 Viagem</button>
+    <button onclick="trocarLista('filmes')">🎬 Filmes</button>
+</div>
+
+<div class="input-area">
+    <input type="text" id="input-tarefa" placeholder="Digite algo...">
+    <button id="botao-add">Adicionar</button>
+</div>
+
+<ul id="compras"></ul>
+<ul id="viagem" class="escondido"></ul>
+<ul id="filmes" class="escondido"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>
